@@ -1,0 +1,41 @@
+# IntelliJ / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# GitHub Copilot (common config folders/files)
+.copilot/
+*.copilot
+.github/copilot.yml
+.github/copilot/
+copilot.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Environment / virtualenvs
+.env
+.venv/
+venv/
+
+# Build / output
+dist/
+build/
+
+# Misc
+node_modules/
+coverage/
+
+# Keep this repo's docs and image assets tracked (don't ignore imgs/)
+# ...existing code...
+

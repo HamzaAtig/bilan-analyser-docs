@@ -8,18 +8,19 @@
 
 ## Table des matières
 
-- [accroche](#accroche)
-- [en-un-coup-d-oeil-fonctionnalites-principales](#en-un-coup-d-oeil-fonctionnalites-principales)
-- [valeur-benefices-pour-lutilisateur](#valeur-benefices-pour-lutilisateur)
-- [confiance-donnees-securite-message-simple](#confiance-donnees-securite-message-simple)
-- [parcours-utilisateur-workflow](#parcours-utilisateur-workflow)
-- [captures-extraits](#captures-extraits)
-- [graphiques-cles](#graphiques-cles)
-- [export-excel-xlsx-pourquoi-cest-important](#export-excel-xlsx-pourquoi-cest-important)
+- [Introduction](#accroche)
+- [Fonctionnalités principales](#fonctionnalites-principales)
+- [Valeur et bénéfices pour l'utilisateur](#valeur-et-benefices-pour-lutilisateur)
+- [Confiance — données et sécurité](#confiance-donnees-et-securite)
+- [Parcours utilisateur](#parcours-utilisateur)
+- [Captures — extraits](#captures--extraits)
+- [Graphiques clés](#graphiques-clés)
+- [Export Excel (XLSX)](#export-excel-xlsx)
 
 ---
 
-## accroche
+<a id="accroche"></a>
+## Introduction
 
 BilanAnalyser transforme un export bancaire (**CSV**) en un **rapport financier clair, visuel et actionnable** — **page web + PDF + Excel** — pensé pour les indépendants, micro‑entreprises et petites sociétés.
 
@@ -31,10 +32,11 @@ Pourquoi l’essayer ?
 
 ---
 
-## en-un-coup-d-oeil-fonctionnalites-principales
+<a id="fonctionnalites-principales"></a>
+## Fonctionnalités principales
 
 - Import **CSV** + **JSON complémentaire** (dépenses hors‑banque si besoin).
-- Catégorisation automatique (règles + normalisation ; fuzzy matching quand pertinent).
+- Catégorisation automatique (règles + normalisation ; recherche approximative (fuzzy matching) quand pertinent).
 - Calculs essentiels :
     - CA, dépenses par catégorie,
     - **TVA** (collectée / déductible / due),
@@ -49,7 +51,8 @@ Pourquoi l’essayer ?
 
 ---
 
-## valeur-benefices-pour-lutilisateur
+<a id="valeur-et-benefices-pour-lutilisateur"></a>
+## Valeur et bénéfices pour l'utilisateur
 
 - **Gain de temps** : vision globale rapide (CA / charges / TVA / trésorerie).
 - **Moins d’erreurs** : catégorisation automatique + corrections simples.
@@ -58,31 +61,31 @@ Pourquoi l’essayer ?
 
 ---
 
-## confiance-donnees-securite-message-simple
+<a id="confiance-donnees-et-securite"></a>
+## Confiance — données et sécurité
 
 🔒 **Confidentialité / sécurité (MVP)**
 - **Pas de partage / revente** de données.
-- **Pas de données personnelles sensibles requises** : privilégier un CSV “chiffres only”.
+- **Pas de données personnelles sensibles requises** : privilégier un CSV « chiffres uniquement ».
 - Selon le mode d’exécution/déploiement : **pas de stockage long terme** ou **purge courte** (à confirmer selon l’environnement).
 
 **Recommandation pour tester :** pas d’IBAN, pas de noms/adresses, pas de libellés trop personnels. Utiliser un CSV anonymisé si possible.
 
 ---
 
-## parcours-utilisateur-workflow
+## Parcours utilisateur
 
-1. Tu m’envoies un **CSV anonyme** (chiffres only, **sans IBAN / perso**).
-2. Génération du **rapport** (web/PDF) + **export Excel (XLSX)**.
-3. Tu me donnes 2–3 retours : compréhension, catégories, chiffres utiles.
-4. On itère : tuning des règles / ajout de visualisations si nécessaire.
+1. Envoie un **CSV anonyme** (chiffres uniquement, **sans IBAN ni données personnelles**).
+2. Saisis les paramètres de la simulation (type d’entreprise, régime fiscal, lignes hors‑banque si nécessaire).
+3. Génère le **rapport** (web/PDF) et l’**export Excel (XLSX)**.
+4. Récupère les retours des utilisateurs, si présents : compréhension, catégories, chiffres utiles.
+5. Itère : ajuste les règles / ajoute des visualisations si nécessaire.
 
-> Tarif : **tarif de lancement à venir**. Objectif actuel : feedback & amélioration rapide.
+> Tarif : **lancement à venir**. Objectif actuel : feedback & amélioration rapide.
 
 ---
 
-## captures-extraits
-
-> Note : images extraites du dossier `docs/imgs`. Les images ont été renommées pour faciliter la réutilisation.
+## Captures — extraits
 
 ### Formulaire d’upload
 ![Formulaire upload](imgs/002_upload_form_extrajson.jpg "Formulaire upload CSV")
@@ -90,14 +93,14 @@ Pourquoi l’essayer ?
 ### Saisie des données supplémentaires (JSON / lignes extra)
 ![Formulaire extra JSON](imgs/003_upload_form_extrajson_step2.jpg "Modal extra JSON pour lignes supplémentaires")
 
-### Résultat — Message de succès et téléchargement Excel
-L’image suivante indique qu’une génération du rapport s’est correctement terminée ; l’interface propose également un bouton permettant de télécharger la synthèse au format Excel (XLSX) pour réutilisation ou archivage.
+### Résultat — message de succès et téléchargement Excel
+L’image suivante montre qu’une génération du rapport s’est correctement terminée ; l’interface propose également un bouton permettant de télécharger la synthèse au format Excel (XLSX) pour réutilisation ou archivage.
 
 ![Téléchargement synthèse (exemple)](imgs/web/004_result_summary_text.jpg "Génération terminée — bouton de téléchargement Excel")
 ### Résultat — synthèse & tableaux
 ![Synthèse globale](imgs/web/004_result_summary.jpg "Synthèse — page résultat (résumé)")
 
-### Détail opérations / aperçu par poste
+### Détail des opérations / aperçu par poste
 ![Opérations - aperçu](imgs/web/005_result_operations_overview.jpg "Détail opérations — par poste")
 
 ### Détails par mois (CA, tendances)
@@ -111,9 +114,9 @@ L’image suivante indique qu’une génération du rapport s’est correctement
 
 ---
 
-## graphiques-cles
+## Graphiques clés
 
-Les graphes sont centraux : ils permettent une lecture rapide et “actionnable”.
+Les graphes sont centraux : ils permettent une lecture rapide et « actionnable ».
 
 1) **Évolution mensuelle du chiffre d'affaires**
 - Type : colonnes ou courbe
@@ -133,13 +136,11 @@ Les graphes sont centraux : ils permettent une lecture rapide et “actionnable�
 
 ![Volume ops par catégorie](imgs/web/005_result_operations_overview.jpg "Nombre d'opérations par catégorie")
 
-> Astuce : un titre clair + la période (ex. “Août 2024 → Décembre 2025”) rendent le graphe immédiatement compréhensible.
-
 ---
 
-## export-excel-xlsx-pourquoi-cest-important
+## Export Excel (XLSX)
 
-L’Excel n’est pas un “bonus”, c’est un **livrable opérationnel** :
+L’Excel n’est pas un « bonus », c’est un **livrable opérationnel** :
 
 - **Résumé chiffré** : CA / charges / TVA / trésorerie (période)
 - **Détails** : tableaux par catégorie / mois / année
@@ -147,5 +148,5 @@ L’Excel n’est pas un “bonus”, c’est un **livrable opérationnel** :
 - **Réconciliation** : tu peux recouper rapidement avec tes propres suivis
 
 
-**⚠️ Dernier rappel :** outil indicatif (MVP). **Ne remplace pas** un bilan officiel / un pro.  
+**⚠️ Dernier rappel :** outil indicatif (MVP). **Ne remplace pas** un bilan officiel ni un professionnel.
 Test possible via DM (CSV anonymisé recommandé).
